@@ -1,9 +1,9 @@
 {
   "skill": "filpgf-review-work",
   "repository": "https://github.com/show-karma/filecoin-grants",
-  "commit": "9505fd058d71980fb230acf507d4041de90f565b",
+  "commit": "641ca068dd07f7a249aa4ded15be8abafe461680",
   "path": "skills/filpgf-review-work",
-  "sourceUrl": "https://github.com/show-karma/filecoin-grants/tree/9505fd058d71980fb230acf507d4041de90f565b/skills/filpgf-review-work",
+  "sourceUrl": "https://github.com/show-karma/filecoin-grants/tree/641ca068dd07f7a249aa4ded15be8abafe461680/skills/filpgf-review-work",
   "license": "MIT",
   "licenseFile": "LICENSE",
   "licenseEvidence": "SKILL.md frontmatter license: MIT; repository LICENSE (MIT)",
