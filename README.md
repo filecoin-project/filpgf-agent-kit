@@ -6,10 +6,12 @@ It ships seven skills (four from upstream maintainers) and the Artio and Karma M
 
 ## Install
 
-### Claude Code
-
 > [!TIP]
-> **Ask your agent:** Install the `filecoin-project/filpgf-agent-kit` plugin in Claude Code.
+> **Ask your agent:** Install the `filecoin-project/filpgf-agent-kit` plugin.
+
+The same prompt works across supported clients. To install manually, follow the steps for your client below.
+
+### Claude Code
 
 ```sh
 claude plugin marketplace add filecoin-project/filpgf-agent-kit
@@ -17,9 +19,6 @@ claude plugin install filpgf@filpgf
 ```
 
 ### Codex CLI and ChatGPT desktop
-
-> [!TIP]
-> **Ask your agent:** Install the `filecoin-project/filpgf-agent-kit` plugin in Codex.
 
 ```sh
 codex plugin marketplace add filecoin-project/filpgf-agent-kit
@@ -30,31 +29,19 @@ ChatGPT desktop picks up the marketplace after a restart. Install the kit from i
 
 ### Pi
 
-> [!TIP]
-> **Ask your agent:** Install the `filecoin-project/filpgf-agent-kit` package in Pi.
-
 ```sh
 pi install git:github.com/filecoin-project/filpgf-agent-kit
 ```
 
 ### VS Code
 
-> [!TIP]
-> **Ask your agent:** Add the `filecoin-project/filpgf-agent-kit` marketplace to my VS Code settings.
-
 Add `"filecoin-project/filpgf-agent-kit"` to the `chat.plugins.marketplaces` setting, then install `filpgf` from the Extensions view.
 
 ### ChatGPT workspace
 
-> [!TIP]
-> **Ask your agent:** Help me import the `filecoin-project/filpgf-agent-kit` marketplace into my ChatGPT workspace.
-
 Admins: **Admin console > Plugins > Add > Import marketplace**, source `https://github.com/filecoin-project/filpgf-agent-kit`, branch `main`. See [OpenAI's guide](https://help.openai.com/en/articles/20001504).
 
 ### Claude chat and Cowork
-
-> [!TIP]
-> **Ask your agent:** Help me upload the latest `filecoin-project/filpgf-agent-kit` release ZIP to Claude.
 
 Download `filpgf-<version>.zip` from the [latest release](https://github.com/filecoin-project/filpgf-agent-kit/releases/latest) and upload it without extracting in **Customize > Plugins > Add > Upload plugin**.
 
