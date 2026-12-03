@@ -18,8 +18,8 @@ This plugin includes the following upstream skills, copied from pinned commits a
 
 ## filoscope
 
-- Source: https://github.com/davidgasquez/filoscope/tree/2eb3415b9e8cd3247d73d96b6c83632b38608a65
-- Commit: `2eb3415b9e8cd3247d73d96b6c83632b38608a65`
+- Source: https://github.com/davidgasquez/filoscope/tree/570411a144619d4d3d1d384f087dd687bc654590
+- Commit: `570411a144619d4d3d1d384f087dd687bc654590`
 - License: MIT (full text in `skills/filoscope/LICENSE`)
 - License evidence: SKILL.md frontmatter license: MIT; repository LICENSE (MIT)
 

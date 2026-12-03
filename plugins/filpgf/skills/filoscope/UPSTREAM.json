@@ -1,9 +1,9 @@
 {
   "skill": "filoscope",
   "repository": "https://github.com/davidgasquez/filoscope",
-  "commit": "2eb3415b9e8cd3247d73d96b6c83632b38608a65",
+  "commit": "570411a144619d4d3d1d384f087dd687bc654590",
   "path": ".",
-  "sourceUrl": "https://github.com/davidgasquez/filoscope/tree/2eb3415b9e8cd3247d73d96b6c83632b38608a65",
+  "sourceUrl": "https://github.com/davidgasquez/filoscope/tree/570411a144619d4d3d1d384f087dd687bc654590",
   "license": "MIT",
   "licenseFile": "LICENSE",
   "licenseEvidence": "SKILL.md frontmatter license: MIT; repository LICENSE (MIT)",
