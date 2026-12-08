@@ -25,8 +25,8 @@ This plugin includes the following upstream skills, copied from pinned commits a
 
 ## fdp
 
-- Source: https://github.com/davidgasquez/filecoin-data-portal/tree/898b42300c8860025887842f0e7f575833539315/web/public
-- Commit: `898b42300c8860025887842f0e7f575833539315`
+- Source: https://github.com/davidgasquez/filecoin-data-portal/tree/9e237bedb0325c4d9b2b31d4842b072924127f57/web/public
+- Commit: `9e237bedb0325c4d9b2b31d4842b072924127f57`
 - License: MIT (full text in `skills/fdp/LICENSE`)
 - License evidence: repository LICENSE (MIT); SKILL.md has no license field
 - Modified: rewrite-root-relative-links in `SKILL.md` (origin https://filecoindataportal.xyz)
