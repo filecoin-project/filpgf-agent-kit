@@ -1,9 +1,9 @@
 {
   "skill": "filpgf-read-karma",
   "repository": "https://github.com/show-karma/filecoin-grants",
-  "commit": "641ca068dd07f7a249aa4ded15be8abafe461680",
+  "commit": "7f7ac1fca0fed0c9a9b417020542c6ef8d7b9fd5",
   "path": "skills/filpgf-read-karma",
-  "sourceUrl": "https://github.com/show-karma/filecoin-grants/tree/641ca068dd07f7a249aa4ded15be8abafe461680/skills/filpgf-read-karma",
+  "sourceUrl": "https://github.com/show-karma/filecoin-grants/tree/7f7ac1fca0fed0c9a9b417020542c6ef8d7b9fd5/skills/filpgf-read-karma",
   "license": "MIT",
   "licenseFile": "LICENSE",
   "licenseEvidence": "SKILL.md frontmatter license: MIT; repository LICENSE (MIT)",

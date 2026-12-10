@@ -7,7 +7,7 @@
         "type": "git",
         "url": "https://github.com/show-karma/filecoin-grants",
         "ref": "main",
-        "commit": "641ca068dd07f7a249aa4ded15be8abafe461680"
+        "commit": "7f7ac1fca0fed0c9a9b417020542c6ef8d7b9fd5"
       },
       "path": "skills/filpgf-read-karma",
       "license": {
@@ -26,7 +26,7 @@
         "type": "git",
         "url": "https://github.com/show-karma/filecoin-grants",
         "ref": "main",
-        "commit": "641ca068dd07f7a249aa4ded15be8abafe461680"
+        "commit": "7f7ac1fca0fed0c9a9b417020542c6ef8d7b9fd5"
       },
       "path": "skills/filpgf-review-work",
       "license": {
@@ -70,7 +70,7 @@
         "type": "git",
         "url": "https://github.com/davidgasquez/filecoin-data-portal",
         "ref": "main",
-        "commit": "392f65d1725d26bff68454f2e9c155c4200e912a"
+        "commit": "06cfb0f8a3eb1987fc2dfefe5a43585d7431b9ac"
       },
       "path": "web/public",
       "include": [
