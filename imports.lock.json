@@ -70,7 +70,7 @@
         "type": "git",
         "url": "https://github.com/davidgasquez/filecoin-data-portal",
         "ref": "main",
-        "commit": "09e393d31d9d3b40d152da4c210c6edad50fc4b5"
+        "commit": "9e42166f4c5d185ab13ee9ab46e0d50fef893694"
       },
       "path": "web/public",
       "include": [
