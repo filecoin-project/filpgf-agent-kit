@@ -4,15 +4,15 @@ This plugin includes the following upstream skills, copied from pinned commits a
 
 ## filpgf-read-karma
 
-- Source: https://github.com/show-karma/filecoin-grants/tree/7f7ac1fca0fed0c9a9b417020542c6ef8d7b9fd5/skills/filpgf-read-karma
-- Commit: `7f7ac1fca0fed0c9a9b417020542c6ef8d7b9fd5`
+- Source: https://github.com/show-karma/filecoin-grants/tree/567cc5723c6198256e698b84c81bdcab0efa7a9e/skills/filpgf-read-karma
+- Commit: `567cc5723c6198256e698b84c81bdcab0efa7a9e`
 - License: MIT (full text in `skills/filpgf-read-karma/LICENSE`)
 - License evidence: SKILL.md frontmatter license: MIT; repository LICENSE (MIT)
 
 ## filpgf-review-work
 
-- Source: https://github.com/show-karma/filecoin-grants/tree/7f7ac1fca0fed0c9a9b417020542c6ef8d7b9fd5/skills/filpgf-review-work
-- Commit: `7f7ac1fca0fed0c9a9b417020542c6ef8d7b9fd5`
+- Source: https://github.com/show-karma/filecoin-grants/tree/567cc5723c6198256e698b84c81bdcab0efa7a9e/skills/filpgf-review-work
+- Commit: `567cc5723c6198256e698b84c81bdcab0efa7a9e`
 - License: MIT (full text in `skills/filpgf-review-work/LICENSE`)
 - License evidence: SKILL.md frontmatter license: MIT; repository LICENSE (MIT)
 
@@ -25,8 +25,8 @@ This plugin includes the following upstream skills, copied from pinned commits a
 
 ## fdp
 
-- Source: https://github.com/davidgasquez/filecoin-data-portal/tree/9e42166f4c5d185ab13ee9ab46e0d50fef893694/web/public
-- Commit: `9e42166f4c5d185ab13ee9ab46e0d50fef893694`
+- Source: https://github.com/davidgasquez/filecoin-data-portal/tree/6c080e2402a8aa34c460543a2ddce8dfd2b2949f/web/public
+- Commit: `6c080e2402a8aa34c460543a2ddce8dfd2b2949f`
 - License: MIT (full text in `skills/fdp/LICENSE`)
 - License evidence: repository LICENSE (MIT); SKILL.md has no license field
 - Modified: rewrite-root-relative-links in `SKILL.md` (origin https://filecoindataportal.xyz)

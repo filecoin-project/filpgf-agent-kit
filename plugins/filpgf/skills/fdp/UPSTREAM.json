@@ -1,9 +1,9 @@
 {
   "skill": "fdp",
   "repository": "https://github.com/davidgasquez/filecoin-data-portal",
-  "commit": "9e42166f4c5d185ab13ee9ab46e0d50fef893694",
+  "commit": "6c080e2402a8aa34c460543a2ddce8dfd2b2949f",
   "path": "web/public",
-  "sourceUrl": "https://github.com/davidgasquez/filecoin-data-portal/tree/9e42166f4c5d185ab13ee9ab46e0d50fef893694/web/public",
+  "sourceUrl": "https://github.com/davidgasquez/filecoin-data-portal/tree/6c080e2402a8aa34c460543a2ddce8dfd2b2949f/web/public",
   "license": "MIT",
   "licenseFile": "LICENSE",
   "licenseEvidence": "repository LICENSE (MIT); SKILL.md has no license field",
